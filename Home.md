@@ -11,3 +11,9 @@
 
 ## Creazione Ricetta
 ![](https://i.ibb.co/1GYWYsZ/crearicetta.png)
+
+## Profilo
+![](https://i.ibb.co/NjmzDx0/profilo.png)
+
+## Le mie ricette
+![](https://i.ibb.co/DgGK0Bx/lemiericette.png)
